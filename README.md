@@ -1,16 +1,21 @@
-## Hi there 👋
+## 👋 Hi, I'm Sajjad Hossan Saju
 
-<!--
-**saju-ceh/saju-ceh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cybersecurity Enthusiast & Ethical Hacker  
+🛡️ Focused on Web Application Security & Pentesting  
+🌍 Open to Remote Opportunities  
 
-Here are some ideas to get you started:
+### 🧰 Skills
+- Web Application Security
+- OWASP Top 10
+- Linux & Networking
+- Vulnerability Assessment
+- Basic Python & Bash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- Cybersecurity Notes
+- Vulnerability Reporting Samples
+- Pentesting Scripts
+
+### 📫 Contact
+- LinkedIn: www.linkedin.com/in/sajjad-hossan-saju-6a0723340
+- Email: sajjadhossansaju9@gmail.com
